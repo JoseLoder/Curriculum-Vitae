@@ -136,7 +136,7 @@ export function Experience() {
                         />
                         <AccordionSecondLevel
                             job="Ayudante de cocina"
-                            time="Enero 2019 - Mayo 2020"
+                            time="Enero 2019 - Mayo 2019"
                             ubication="Cafe Bar La Lonja, Roquetas de Mar, Almería."
                             functions="Encargado de la plancha."
                         />
