@@ -57,7 +57,7 @@ export function Experience() {
                         <AccordionSecondLevel
                             job="Carta IA · Proyecto propio (MVP desplegado)"
                             time="2026 - Actualidad"
-                            ubication="Proyecto propio · En remoto · Málaga, Andalucía, España"
+                            ubication="Proyecto propio · En remoto · Almería, Andalucía, España"
                             functions="Carta digital para restaurantes con un asistente de IA que entiende alergias, dietas y gustos, y un panel para que el restaurante gestione su carta."
                             description={<>
                                 <p>Descripción detallada de las funciones realizadas:</p>
